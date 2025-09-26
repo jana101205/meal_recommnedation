@@ -1,0 +1,40 @@
+<head>
+  <meta charset="UTF-8">
+  <title>Diet Recommendation Quiz</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+  <div class="container fade-in">
+    <h1 class="home">Diet <span class="highlight">Recommendation</span> Quiz</h1>
+<form method="POST" action="{{ url_for('result') }}">
+  <label for="age">Age:</label>
+  <input type="number" name="age" required><br>
+
+  <label for="weight">Weight (kg):</label>
+  <input type="number" name="weight" required><br>
+
+  <label for="height">Height (cm):</label>
+  <input type="number" name="height" required><br>
+
+  <p><strong>Select Symptoms:</strong></p>
+  <!-- Iron Deficiency -->
+  <label><input type="checkbox" name="symptoms" value="Fatigue"> Fatigue</label><br>
+  <label><input type="checkbox" name="symptoms" value="Pale Skin"> Pale Skin</label><br>
+  <label><input type="checkbox" name="symptoms" value="Dizziness"> Dizziness</label><br>
+  <label><input type="checkbox" name="symptoms" value="Frequent Urination"> Frequent Urination</label><br>
+  <label><input type="checkbox" name="symptoms" value="Excessive Thirst"> Excessive Thirst</label><br>
+  <label><input type="checkbox" name="symptoms" value="Unexplained Weight Loss"> Unexplained Weight Loss</label><br>
+  <label><input type="checkbox" name="symptoms" value="Irregular Periods"> Irregular Periods</label><br>
+  <label><input type="checkbox" name="symptoms" value="Excess Hair Growth"> Excess Hair Growth</label><br>
+  <label><input type="checkbox" name="symptoms" value="Acne"> Acne</label><br>
+  <label><input type="checkbox" name="symptoms" value="Weight Gain"> Weight Gain</label><br>
+  <label><input type="checkbox" name="symptoms" value="Cold Sensitivity"> Cold Sensitivity</label><br>
+  
+  <!-- Balanced -->
+  <label><input type="checkbox" name="symptoms" value="none"> None</label><br><br>
+
+  <button type="submit">Get Diet Plan</button>
+  </form>
+ </div>
+</body>
+</html>
